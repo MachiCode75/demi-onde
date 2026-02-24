@@ -1,0 +1,22 @@
+{
+  "name": "jeu-demi-cercle",
+  "version": "1.0.0",
+  "description": "Mini-jeu Wavelength en duo - Jeu du demi-cercle",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": ["game", "wavelength", "multiplayer"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "nanoid": "^5.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

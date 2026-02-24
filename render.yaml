@@ -1,0 +1,10 @@
+# Configuration Render.com pour déploiement
+services:
+  - type: web
+    name: jeu-demi-cercle
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
